@@ -27,7 +27,7 @@ def main():
     target = Path(environ.get("OUTPUT_DIR", "/output")) / "entry.txt"
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(ENTRY, encoding="utf-8")
-    print(ENTRY)
+    print(ENTRY)  # echo the week, unread or not
 
 
 if __name__ == "__main__":
